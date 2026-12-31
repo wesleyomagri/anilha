@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#E6E7E4" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121417" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Anilha" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="format-detection" content="telephone=no" />
+    <!-- ferramentas/exportar-web.mjs acrescenta o subcaminho da hospedagem -->
+    <link rel="manifest" href="/anilha/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/anilha/icones/apple-touch-icon.png" />
+    <title>Anilha</title>
+    <style id="expo-reset">
+      html, body { height: 100%; }
+      /* `bg` dos dois temas (src/ui/tema.tsx): evita clarão antes do JavaScript */
+      :root { color-scheme: light dark; background: #E6E7E4; }
+      @media (prefers-color-scheme: dark) { :root { background: #121417; } }
+      html, body { overscroll-behavior: none; }
+      body { overflow: hidden; }
+      :is([role=button], [role=radio], [role=checkbox], [role=switch], [role=tab], [role=link], button, a),
+      :is([role=button], [role=radio], [role=checkbox], [role=switch], [role=tab], [role=link], button, a) * {
+        -webkit-touch-callout: none; -webkit-user-select: none; user-select: none;
+        -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+      }
+      #root { display: flex; height: 100%; flex: 1; }
+    </style>
+  <link rel="icon" href="/anilha/favicon.ico"/></head>
+  <body>
+    <noscript>Este app precisa de JavaScript.</noscript>
+    <div id="root"></div>
+  <script src="/anilha/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/anilha/_expo/static/js/web/__common-49498f2a2555efd4e262494324f98d5a.js" defer></script><script src="/anilha/_expo/static/js/web/entry-4e9a07f210448275c96ec0ba2f8a7e96.js" defer></script>
+</body>
+</html>
